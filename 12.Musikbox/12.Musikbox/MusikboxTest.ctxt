@@ -1,0 +1,8 @@
+#BlueJ class context
+#Thu Nov 26 16:41:45 CET 2026
+comment0.target=MusikboxTest
+comment0.text=\r\n Die Test-Klasse MusikboxTest.\r\n\r\n @author  (Ihr Name)\r\n @version (eine Versionsnummer oder ein Datum)\r\n
+comment1.target=void testGetLand()
+comment2.target=void testGetHersteller()
+comment3.target=void testFehlerfallKeinLeerzeichen()
+numComments=4

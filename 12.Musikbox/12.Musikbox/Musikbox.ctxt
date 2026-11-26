@@ -1,0 +1,18 @@
+#BlueJ class context
+#Thu Nov 26 16:38:37 CET 2026
+comment0.target=Musikbox
+comment1.params=neuHersteller neuLautstaerke neuBluetooth
+comment1.target=Musikbox(java.lang.String, int, boolean)
+comment10.params=neuBluetooth
+comment10.target=void setBluetooth(boolean)
+comment2.target=Musikbox()
+comment3.target=void printMusikbox()
+comment4.target=java.lang.String getLand()
+comment5.target=java.lang.String getHersteller()
+comment6.target=int getLautstaerker()
+comment7.target=boolean getBluetooth()
+comment8.params=neuHersteller
+comment8.target=void setHersteller(java.lang.String)
+comment9.params=neuLautstaerke
+comment9.target=void setLautstaerke(int)
+numComments=11
