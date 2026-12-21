@@ -1,0 +1,18 @@
+#BlueJ class context
+#Mon Dec 21 12:15:57 CET 2026
+comment0.target=Musikboxlager
+comment1.target=Musikboxlager()
+comment10.target=int maxLautstaerke()
+comment11.target=int maxLautstaerkeOhneBluetooth()
+comment2.params=name
+comment2.target=Musikboxlager(java.lang.String)
+comment3.target=java.lang.String getName()
+comment4.params=name
+comment4.target=void setName(java.lang.String)
+comment5.params=neu
+comment5.target=void hinzufugen(Musikbox)
+comment6.target=void printMusikboxlager()
+comment7.target=int anzMusikbox()
+comment8.target=int anzBluetooth()
+comment9.target=int minLautstaerke()
+numComments=12

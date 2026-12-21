@@ -1,0 +1,22 @@
+#BlueJ class context
+#Mon Dec 21 12:19:22 CET 2026
+comment0.target=MusikboxlagerTest
+comment1.target=void setUp()
+comment10.target=void testMinZweiterPlatz()
+comment11.target=void testMinDritterPlatz()
+comment12.target=void testMaxLeer()
+comment13.target=void testMaxErsterPlatz()
+comment14.target=void testMaxZweiterPlatz()
+comment15.target=void testMaxDritterPlatz()
+comment16.target=void testMaxOhneBluetoothLeer()
+comment17.target=void testMaxOhneBluetoothNurBluetooth()
+comment18.target=void testMaxOhneBluetoothGemischt()
+comment2.target=void testAnzMusikbox()
+comment3.target=void testAnzBluetooth()
+comment4.target=void testAnzBluetoothNull()
+comment5.target=void testAnzBluetoothEins()
+comment6.target=void testAnzBluetoothZwei()
+comment7.target=void testAnzBluetoothDrei()
+comment8.target=void testMinLeer()
+comment9.target=void testMinErsterPlatz()
+numComments=19
